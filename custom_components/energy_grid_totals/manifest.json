@@ -1,0 +1,13 @@
+{
+  "domain": "energy_grid_totals",
+  "name": "Energy Dashboard Grid Totals",
+  "codeowners": [],
+  "config_flow": true,
+  "dependencies": ["energy"],
+  "documentation": "https://github.com/yourname/ha-energy-grid-totals",
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "issue_tracker": "https://github.com/yourname/ha-energy-grid-totals/issues",
+  "single_config_entry": true,
+  "version": "1.0.0"
+}
